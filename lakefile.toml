@@ -1,0 +1,5 @@
+name = "abtest"
+version = "0.1.0"
+defaultTargets = ["Module"]
+[[lean_lib]]
+name = "Module"
